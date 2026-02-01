@@ -1,7 +1,7 @@
 # Requirements: Language Study Helper
 
 **Defined:** 2026-02-02
-**Core Value:** Vocabulary builds on itself — every new word you learn gets woven into future examples, creating a web of interconnected context that reinforces retention.
+**Core Value:** Vocabulary builds on itself - every new word you learn gets woven into future examples, creating a web of interconnected context that reinforces retention.
 
 ## v1 Requirements
 
@@ -41,7 +41,7 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Platform
 
 - [ ] **PLAT-01**: App runs as web application accessible from browser
-- [ ] **PLAT-02**: User can configure AI provider API key (OpenAI or Claude)
+- [ ] **PLAT-02**: User can configure AI provider API key (OpenAI, Claude, or Gemini)
 - [ ] **PLAT-03**: App follows system light/dark mode preference
 - [ ] **PLAT-04**: User data stored locally in browser (IndexedDB/localStorage)
 
@@ -94,13 +94,35 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (populated by roadmap) | | |
+| CAPT-01 | Phase 2 | Pending |
+| CAPT-02 | Phase 2 | Pending |
+| CAPT-03 | Phase 2 | Pending |
+| CAPT-04 | Phase 2 | Pending |
+| CAPT-05 | Phase 2 | Pending |
+| CAPT-06 | Phase 2 | Pending |
+| CAPT-07 | Phase 2 | Pending |
+| DISP-01 | Phase 3 | Pending |
+| DISP-02 | Phase 3 | Pending |
+| DISP-03 | Phase 3 | Pending |
+| DISP-04 | Phase 3 | Pending |
+| LINK-01 | Phase 4 | Pending |
+| LINK-02 | Phase 4 | Pending |
+| LINK-03 | Phase 4 | Pending |
+| LINK-04 | Phase 4 | Pending |
+| MAST-01 | Phase 5 | Pending |
+| MAST-02 | Phase 5 | Pending |
+| MAST-03 | Phase 5 | Pending |
+| MAST-04 | Phase 5 | Pending |
+| PLAT-01 | Phase 1 | Pending |
+| PLAT-02 | Phase 1 | Pending |
+| PLAT-03 | Phase 1 | Pending |
+| PLAT-04 | Phase 1 | Pending |
 
 **Coverage:**
-- v1 requirements: 19 total
-- Mapped to phases: 0
-- Unmapped: 19 (pending roadmap)
+- v1 requirements: 23 total
+- Mapped to phases: 23
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-02-02*
-*Last updated: 2026-02-02 after initial definition*
+*Last updated: 2026-02-02 after roadmap creation*
